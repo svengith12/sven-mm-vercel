@@ -24,7 +24,6 @@ function PopupShell({ children }: { children: ReactNode }) {
   )
 }
 
-<<<<<<< HEAD
 function LoadingScreen() {
   return (
     <PopupShell>
@@ -44,8 +43,6 @@ function LoadingScreen() {
   )
 }
 
-=======
->>>>>>> 446f40fdeef3e9e17bc6a88f07a2f0ecc70947f7
 function UnlockPage({ onUnlock }: { onUnlock: () => void }) {
   const [password, setPassword] = useState('')
   const [error, setError] = useState(false)
@@ -165,16 +162,12 @@ function Home({ onLock }: { onLock: () => void }) {
 
 export default function App() {
   const [unlocked, setUnlocked] = useState(false)
-<<<<<<< HEAD
   const [loading, setLoading] = useState(true)
-=======
->>>>>>> 446f40fdeef3e9e17bc6a88f07a2f0ecc70947f7
 
   useEffect(() => {
     if (isExtensionPopup()) {
       document.documentElement.classList.add('is-extension')
     }
-<<<<<<< HEAD
 
     const timer = window.setTimeout(() => setLoading(false), 1000)
     return () => window.clearTimeout(timer)
@@ -184,10 +177,6 @@ export default function App() {
     return <LoadingScreen />
   }
 
-=======
-  }, [])
-
->>>>>>> 446f40fdeef3e9e17bc6a88f07a2f0ecc70947f7
   return unlocked ? (
     <Home onLock={() => setUnlocked(false)} />
   ) : (
