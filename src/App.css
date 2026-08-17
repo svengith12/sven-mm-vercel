@@ -1,0 +1,303 @@
+.mm-modal-root {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 16px;
+  box-sizing: border-box;
+  background: #5c5e62;
+}
+
+.mm-modal {
+  width: 400px;
+  height: 600px;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #fff;
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.12),
+    0 12px 40px rgba(0, 0, 0, 0.35);
+}
+
+.app-shell {
+  width: 400px;
+  height: 600px;
+  background: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.mm-loading {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  padding-top: 170px;
+  background: #fff;
+  gap: 24px;
+}
+
+.mm-loading-fox {
+  width: 170px;
+  height: 165px;
+  display: block;
+  object-fit: contain;
+}
+
+.mm-loading-spinner {
+  width: 26px;
+  height: 26px;
+  box-sizing: border-box;
+  border: 3px solid #f6851b;
+  border-left-color: transparent;
+  border-radius: 50%;
+  animation: mm-spin 0.8s linear infinite;
+}
+
+@keyframes mm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+html.is-extension .mm-modal-root {
+  min-height: 600px;
+  padding: 0;
+  background: #fff;
+  display: block;
+}
+
+html.is-extension .mm-modal,
+html.is-extension .app-shell {
+  width: 400px;
+  box-shadow: none;
+}
+
+.mm-maincontainer {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  background: var(--mm-surface);
+  font-weight: 400;
+}
+
+.mm-logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8px;
+  line-height: 0;
+}
+
+.mm-logo-wrap img {
+  width: 165px;
+  height: 120px;
+  display: block;
+}
+
+.mm-form {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  margin: 24px 0 2px;
+}
+
+.mm-formgroup {
+  width: 100%;
+  position: relative;
+}
+
+.form-input,
+#mm-pass {
+  -webkit-appearance: none;
+  appearance: none;
+  box-sizing: border-box;
+  width: 100%;
+  background: var(--mm-surface);
+  border: 1px solid var(--mm-border);
+  border-radius: 10px;
+  color: var(--mm-text);
+  font-size: 16px;
+  outline: 0;
+  padding: 14px 16px;
+  position: relative;
+  transition: border-color 0.15s ease-out, box-shadow 0.15s ease-out;
+}
+
+.form-input::placeholder,
+#mm-pass::placeholder {
+  color: var(--mm-muted-text);
+  font-size: 16px;
+  font-weight: 400;
+  opacity: 1;
+}
+
+.form-input:focus,
+#mm-pass:focus {
+  border-color: var(--mm-primary);
+  box-shadow: 0 0 0 1px var(--mm-primary);
+  outline: 0;
+}
+
+.mm-form > p,
+.mm-wrong-pass {
+  color: #f44336;
+  font-family: Euclid Circular B, Helvetica, Arial, sans-serif;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: 0.03333em;
+  line-height: 140%;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+.mm-unlocksubmit {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: 100%;
+  height: 46px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  box-shadow: none;
+  background-color: var(--mm-primary);
+  color: var(--mm-bg);
+  font-family: var(--font-family-default);
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+.mm-unlocksubmit:disabled {
+  cursor: not-allowed;
+}
+
+.mm-unlocksubmit:not(:disabled) {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.mm-forgot {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  margin-top: 10px;
+  padding: 0.75rem 1rem 0.2rem;
+  text-align: center;
+  font-family: var(--font-family-default);
+  font-size: 0.9rem;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.mm-forgota {
+  background-color: initial;
+  color: var(--mm-link);
+  cursor: pointer;
+  line-height: 140%;
+  text-decoration: none;
+}
+
+.mm-forgota:hover {
+  color: var(--mm-link);
+  text-decoration: underline;
+}
+
+.mm-help {
+  position: relative;
+  z-index: 1;
+  margin-top: 10px;
+  font-family: var(--font-family-default);
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--mm-text);
+  text-align: center;
+}
+
+.mm-help-a {
+  color: var(--mm-link);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mm-help-a:hover {
+  color: var(--mm-link);
+  text-decoration: underline;
+}
+
+.nm-metamask-logo {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.nm-metamask-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.nm-metamask-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.home {
+  flex: 1;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  text-align: center;
+  gap: 12px;
+}
+
+.home h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.home p {
+  margin: 0;
+  color: #66676a;
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 280px;
+}
+
+.home-lock {
+  margin-top: 16px;
+  width: 100%;
+  max-width: 280px;
+}
