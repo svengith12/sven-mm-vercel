@@ -27,6 +27,7 @@
   overflow: hidden;
 }
 
+<<<<<<< HEAD
 .mm-loading {
   width: 100%;
   height: 100%;
@@ -63,6 +64,8 @@
   }
 }
 
+=======
+>>>>>>> 446f40fdeef3e9e17bc6a88f07a2f0ecc70947f7
 html.is-extension .mm-modal-root {
   min-height: 600px;
   padding: 0;
