@@ -1,0 +1,99 @@
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --brand-grey-000: #ffffff;
+  --brand-grey-200: #babbbe;
+  --brand-grey-400: #949596;
+  --brand-grey-500: #66676a;
+  --brand-grey-900: #131416;
+  --brand-blue-500: #4459ff;
+  --brand-blue-600: #2c3dc5;
+
+  --color-background-default: var(--brand-grey-000);
+  --color-text-default: var(--brand-grey-900);
+  --color-text-muted: var(--brand-grey-200);
+  --color-icon-default: var(--brand-grey-900);
+  --color-icon-default-hover: #2a2b2c;
+  --color-icon-muted: var(--brand-grey-200);
+  --color-border-default: var(--brand-grey-400);
+  --color-border-muted: #bbc0c5;
+  --color-primary-default: var(--brand-blue-500);
+  --color-primary-default-hover: var(--brand-blue-600);
+  --color-primary-inverse: var(--brand-grey-000);
+  --color-error-default: #ca3542;
+  --font-family-default: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mm-surface: #ffffff;
+  --mm-border: #b6bbc8;
+  --mm-text: #000000;
+  --mm-bg: #ffffff;
+  --mm-primary: #131314;
+  --mm-link: #445aff;
+  --mm-muted-text: #6a737d;
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: var(--font-family-default);
+  background: #5c5e62;
+  color: var(--color-text-default);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  padding: 0;
+  color: inherit;
+}
+
+html.is-extension,
+html.is-extension body,
+html.is-extension #root {
+  width: 400px;
+  height: 600px;
+  overflow: hidden;
+  background: #fff;
+}

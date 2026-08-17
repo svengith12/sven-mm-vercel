@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "VaultFox Unlock",
+  "description": "Local unlock UI demo inspired by MetaMask popup layout.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "VaultFox",
+    "default_icon": {
+      "32": "mm/icon-32.png",
+      "128": "mm/icon-128.png"
+    }
+  },
+  "icons": {
+    "32": "mm/icon-32.png",
+    "128": "mm/icon-128.png"
+  }
+}
